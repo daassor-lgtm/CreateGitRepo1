@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For smooth scroll entry animations and hover effects"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For class merging in reusable components"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Dark cyberpunk professional background, abstract deep violet and blue glowing geometric shapes, subtle code matrix or server rack elements, unbranded, dark and sleek, high end gaming vibe"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/minecraft-texture.png"
+    description: "Abstract dark 3D blocky landscape, neon edge highlights, subtle deep purple and green accents, cinematic lighting, very dark background"
+    aspect_ratio: "16:9"
+
+notes:
+  - Site is a static single-page portfolio, no backend API calls required.
+  - Entire application is set to RTL direction for Hebrew support.
